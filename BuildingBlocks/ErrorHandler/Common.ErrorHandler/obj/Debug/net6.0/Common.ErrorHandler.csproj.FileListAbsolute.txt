@@ -1,0 +1,13 @@
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\bin\Debug\net6.0\Common.ErrorHandler.deps.json
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\bin\Debug\net6.0\Common.ErrorHandler.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\bin\Debug\net6.0\Common.ErrorHandler.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.csproj.AssemblyReference.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.GeneratedMSBuildEditorConfig.editorconfig
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.AssemblyInfoInputs.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.AssemblyInfo.cs
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.csproj.CoreCompileInputs.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.sourcelink.json
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\refint\Common.ErrorHandler.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\Common.ErrorHandler.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\ErrorHandler\Common.ErrorHandler\obj\Debug\net6.0\ref\Common.ErrorHandler.dll

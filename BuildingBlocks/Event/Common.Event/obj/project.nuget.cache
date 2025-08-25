@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "pXnSiCFwiwuhmNGcOUTHBj/kPh2aE66pLzcsHAnalli1ykqDJNQK0GO9TFhJnN5VkcVl4WweqeiGunkuIwjESg==",
+  "success": true,
+  "projectFilePath": "D:\\Project\\eShop-services\\src\\BuildingBlocks\\Event\\Common.Event\\Common.Event.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alihf\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.25\\microsoft.windowsdesktop.app.ref.6.0.25.nupkg.sha512",
+    "C:\\Users\\alihf\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.25\\microsoft.netcore.app.ref.6.0.25.nupkg.sha512",
+    "C:\\Users\\alihf\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.25\\microsoft.aspnetcore.app.ref.6.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}

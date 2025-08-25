@@ -1,0 +1,16 @@
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\bin\Debug\net6.0\ZeroMqEvent.deps.json
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\bin\Debug\net6.0\ZeroMqEvent.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\bin\Debug\net6.0\ZeroMqEvent.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\bin\Debug\net6.0\Common.Event.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\bin\Debug\net6.0\Common.Event.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.csproj.AssemblyReference.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.GeneratedMSBuildEditorConfig.editorconfig
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.AssemblyInfoInputs.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.AssemblyInfo.cs
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.csproj.CoreCompileInputs.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.sourcelink.json
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.csproj.CopyComplete
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\refint\ZeroMqEvent.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ZeroMqEvent.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\ZeroMqEvent\obj\Debug\net6.0\ref\ZeroMqEvent.dll

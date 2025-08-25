@@ -1,0 +1,2 @@
+obj\Release\net6.0\Proto/Discount.cs \
+obj\Release\net6.0\Proto/DiscountGrpc.cs: Proto/discount.proto

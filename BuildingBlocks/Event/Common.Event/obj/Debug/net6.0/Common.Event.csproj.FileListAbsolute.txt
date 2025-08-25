@@ -1,0 +1,12 @@
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\bin\Debug\net6.0\Common.Event.deps.json
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\bin\Debug\net6.0\Common.Event.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\bin\Debug\net6.0\Common.Event.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.GeneratedMSBuildEditorConfig.editorconfig
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.AssemblyInfoInputs.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.AssemblyInfo.cs
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.csproj.CoreCompileInputs.cache
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.sourcelink.json
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\refint\Common.Event.dll
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\Common.Event.pdb
+E:\Videos\Learning\microservice(ghasemi)\eShop-services\src\BuildingBlocks\Event\Common.Event\obj\Debug\net6.0\ref\Common.Event.dll
